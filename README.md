@@ -1,16 +1,23 @@
-## Hi there 👋
+# Olá, eu sou Breno Cavalcanti 👋
 
-<!--
-**BrenoCavalcantiGit/BrenoCavalcantiGit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estou começando na área de tecnologia, com foco em **Python**, **back-end** e **automação**.
 
-Here are some ideas to get you started:
+## 🎯 Áreas de foco
+- Back-end e APIs REST
+- Automação de tarefas e processos
+- Bancos de dados e SQL
+- Análise de dados
+- Integração de IA em aplicações
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologias
+Python · SQL · Git · GitHub · FastAPI · pandas
+
+## 🎓 Formação
+Certificados concluídos na EBAC:
+- Profissão: Desenvolvedor Full Stack Python
+- Inteligência Artificial
+- Introdução à Programação
+
+## 📫 Contato
+- LinkedIn: [Breno Cavalcanti](https://www.linkedin.com/in/breno-cavalcanti-b8b148373/)
+- E-mail: brenopcavalcanti@gmail.com
